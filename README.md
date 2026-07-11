@@ -4,12 +4,7 @@ A comprehensive University Management System built with Spring Boot and Angular.
 
 ## Demo Video
 
-> **Note**: If the video below does not play, you can [download/watch it directly here](assets/demo_video/Demo_video_UNIverse.mp4).
-
-<video width="100%" controls>
-  <source src="assets/demo_video/Demo_video_UNIverse.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+https://github.com/user-attachments/assets/99dd1d67-a258-4fe0-9f6f-d5f1e468c08a
 
 ## Features
 
@@ -40,37 +35,6 @@ A comprehensive University Management System built with Spring Boot and Angular.
   <img src="assets/ui/auth/02_choose_account.png" width="45%" alt="Choose Account Type">
 </p>
 
-<details>
-<summary><b>Sign-up flows</b> (click to expand)</summary>
-
-**Student**
-
-<p align="center">
-  <img src="assets/ui/auth/03_student_sign_up_1.png" width="24%" alt="Student Sign Up 1">
-  <img src="assets/ui/auth/04_student_sign_up_2.png" width="24%" alt="Student Sign Up 2">
-  <img src="assets/ui/auth/05_student_sign_up_3.png" width="24%" alt="Student Sign Up 3">
-  <img src="assets/ui/auth/06_student_sign_up_4.png" width="24%" alt="Student Sign Up 4">
-</p>
-
-**Doctor**
-
-<p align="center">
-  <img src="assets/ui/auth/07_doctor_sign_up_1.png" width="32%" alt="Doctor Sign Up 1">
-  <img src="assets/ui/auth/08_doctor_sign_up_2.png" width="32%" alt="Doctor Sign Up 2">
-  <img src="assets/ui/auth/09_doctor_sign_up_3.png" width="32%" alt="Doctor Sign Up 3">
-</p>
-
-**Supervisor**
-
-<p align="center">
-  <img src="assets/ui/auth/10_supervisor_sign_up_1.png" width="19%" alt="Supervisor Sign Up 1">
-  <img src="assets/ui/auth/11_supervisor_sign_up_2.png" width="19%" alt="Supervisor Sign Up 2">
-  <img src="assets/ui/auth/12_supervisor_sign_up_3.png" width="19%" alt="Supervisor Sign Up 3">
-  <img src="assets/ui/auth/13_supervisor_sign_up_4.png" width="19%" alt="Supervisor Sign Up 4">
-  <img src="assets/ui/auth/14_supervisor_sign_up_5.png" width="19%" alt="Supervisor Sign Up 5">
-</p>
-
-</details>
 
 ### Student
 
